@@ -1,27 +1,16 @@
-# Core Framework
-fastapi==0.104.1
-uvicorn[standard]==0.24.0
-pydantic==2.5.0
+# Direct dependencies of the backend, pinned (tested with Python 3.12).
+# Optional: `pip install crewai` enables the extra explanations in src/api/game_crew_explain.py.
 
-# Core dependencies
-langgraph==0.2.27
-langchain==0.3.0
-langchain-groq==0.2.0
-groq==0.10.0
+# API
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+pydantic==2.14.4
 
-# LangChain - Versiones compatibles verificadas
-langchain-core==0.1.52
-langchain-community==0.0.38
-
-# HTTP Requests
-httpx==0.25.2
-requests==2.31.0
-
-# Environment Variables
-python-dotenv==1.0.0
+# Agents
+langgraph==1.2.24
+langchain-core==1.8.5
+langchain-groq==1.2.1
 
 # Utilities
-python-multipart==0.0.6
-
-# CrewAI compatible version
-crewai==0.22.5
+requests==2.34.2
+python-dotenv==1.2.4
